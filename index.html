@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>전성혁 | Full-stack 개발자</title>
+<meta name="description" content="서비스 품질 향상과 운영 효율화에 집중하는 Full-stack 개발자 전성혁의 포트폴리오" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          brand: {
+            50: '#eef2ff',
+            100: '#e0e7ff',
+            400: '#818cf8',
+            500: '#6366f1',
+            600: '#4f46e5',
+            700: '#4338ca',
+          },
+        },
+        fontFamily: {
+          sans: ['"Pretendard"', '"Noto Sans KR"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-white text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-300">
+
+  <!-- Nav -->
+  <header class="fixed top-0 inset-x-0 z-50 backdrop-blur bg-white/70 dark:bg-slate-950/70 border-b border-slate-200/70 dark:border-slate-800/70">
+    <nav class="max-w-5xl mx-auto flex items-center justify-between px-6 py-4">
+      <a href="#hero" class="font-bold text-lg tracking-tight">전성혁<span class="text-brand-500">.</span></a>
+      <div class="hidden sm:flex items-center gap-8 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#about" class="hover:text-brand-500 transition-colors">소개</a>
+        <a href="#skills" class="hover:text-brand-500 transition-colors">기술스택</a>
+        <a href="#career" class="hover:text-brand-500 transition-colors">경력</a>
+        <a href="#projects" class="hover:text-brand-500 transition-colors">프로젝트</a>
+        <a href="#contact" class="hover:text-brand-500 transition-colors">연락처</a>
+      </div>
+      <button id="theme-toggle" aria-label="다크모드 전환" class="w-10 h-10 flex items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+        <svg id="icon-sun" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21m8.25-9H18m-12 0H3.75m14.6-6.36-1.59 1.59M6.34 17.66l-1.59 1.59m0-13.5 1.59 1.59M17.66 17.66l1.59 1.59M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0Z"/></svg>
+        <svg id="icon-moon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"/></svg>
+      </button>
+    </nav>
+  </header>
+
+  <main class="pt-24">
+
+    <!-- Hero -->
+    <section id="hero" class="max-w-5xl mx-auto px-6 py-16 sm:py-24 fade-in">
+      <div class="flex flex-col sm:flex-row items-center sm:items-start gap-10">
+        <img src="assets/profile.jpg" alt="전성혁 프로필 사진"
+          class="w-40 h-40 sm:w-48 sm:h-48 rounded-3xl object-cover shadow-xl shadow-brand-500/10 ring-4 ring-white dark:ring-slate-900" />
+        <div class="text-center sm:text-left">
+          <p class="text-brand-500 font-semibold tracking-wide text-sm uppercase mb-2">Full-stack Developer</p>
+          <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">전성혁</h1>
+          <p class="text-lg sm:text-xl text-slate-600 dark:text-slate-300 max-w-xl leading-relaxed">
+            서비스 품질 향상과 운영 효율화에<br class="hidden sm:block" /> 집중하는 Full-stack 개발자입니다.
+          </p>
+          <div class="mt-8 flex flex-wrap justify-center sm:justify-start gap-3">
+            <a href="#projects" class="px-5 py-2.5 rounded-full bg-brand-600 text-white text-sm font-semibold hover:bg-brand-700 transition-colors shadow-lg shadow-brand-500/25">프로젝트 보기</a>
+            <a href="#contact" class="px-5 py-2.5 rounded-full border border-slate-300 dark:border-slate-700 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">연락하기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="max-w-5xl mx-auto px-6 py-16 fade-in">
+      <h2 class="text-sm font-semibold text-brand-500 uppercase tracking-wider mb-2">About</h2>
+      <h3 class="text-2xl sm:text-3xl font-bold mb-6">소개</h3>
+      <p class="text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl mb-10">
+        이기종 시스템 연동, 배치 자동화, 통계 시스템 최적화 등 SI·운영 현장에서 실질적인 효율 개선을 만들어온 7년차 개발자입니다.
+        반복 업무를 자동화하는 도구와 프로세스를 직접 설계해 팀의 처리 속도를 높이는 데 강점이 있습니다.
+      </p>
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <h4 class="font-semibold mb-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-brand-500"></span> 강점
+          </h4>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            반복 업무를 빠르고 정확하게 처리하기 위해 지속적으로 개선 방법을 모색합니다.
+            반복 문의 대응 템플릿, 통계 데이터 중복 제거 자동화 유틸리티 등을 직접 만들어 업무 효율을 높였습니다.
+          </p>
+        </div>
+        <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
+          <h4 class="font-semibold mb-2 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-brand-500"></span> 협업 스타일
+          </h4>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            아는 정보를 동료와 공유하는 것을 좋아하며, 질문받은 내용을 친절하게 설명하고 함께 답을 찾아가는 것을 즐깁니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="max-w-5xl mx-auto px-6 py-16 fade-in">
+      <h2 class="text-sm font-semibold text-brand-500 uppercase tracking-wider mb-2">Skills</h2>
+      <h3 class="text-2xl sm:text-3xl font-bold mb-10">기술 스택</h3>
+
+      <div class="grid sm:grid-cols-2 gap-8">
+        <div>
+          <p class="text-sm font-semibold text-slate-500 dark:text-slate-400 mb-3">Language / Backend</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge">Java</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">JSP</span>
+            <span class="skill-badge">Groovy</span>
+          </div>
+        </div>
+        <div>
+          <p class="text-sm font-semibold text-slate-500 dark:text-slate-400 mb-3">Framework</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge">Spring Framework</span>
+            <span class="skill-badge">전자정부표준프레임워크</span>
+            <span class="skill-badge">Grails</span>
+          </div>
+        </div>
+        <div>
+          <p class="text-sm font-semibold text-slate-500 dark:text-slate-400 mb-3">Database</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge">Oracle</span>
+            <span class="skill-badge">PostgreSQL</span>
+            <span class="skill-badge">MariaDB</span>
+            <span class="skill-badge">MySQL</span>
+            <span class="skill-badge">MSSQL</span>
+          </div>
+        </div>
+        <div>
+          <p class="text-sm font-semibold text-slate-500 dark:text-slate-400 mb-3">Infra / Tools</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge">Jenkins</span>
+            <span class="skill-badge">Tomcat</span>
+            <span class="skill-badge">SVN</span>
+            <span class="skill-badge">Git</span>
+            <span class="skill-badge">Linux</span>
+            <span class="skill-badge">WAS</span>
+            <span class="skill-badge">IIS</span>
+          </div>
+        </div>
+        <div class="sm:col-span-2">
+          <p class="text-sm font-semibold text-slate-500 dark:text-slate-400 mb-3">API / Data</p>
+          <div class="flex flex-wrap gap-2">
+            <span class="skill-badge">RestAPI</span>
+            <span class="skill-badge">MyBatis</span>
+            <span class="skill-badge">iBatis</span>
+            <span class="skill-badge">Quartz</span>
+            <span class="skill-badge">jQuery</span>
+            <span class="skill-badge">CSS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Career Timeline -->
+    <section id="career" class="max-w-5xl mx-auto px-6 py-16 fade-in">
+      <h2 class="text-sm font-semibold text-brand-500 uppercase tracking-wider mb-2">Career</h2>
+      <h3 class="text-2xl sm:text-3xl font-bold mb-10">경력 &amp; 학력</h3>
+
+      <ol class="relative border-s-2 border-slate-200 dark:border-slate-800 ms-3">
+
+        <li class="mb-12 ms-8">
+          <span class="timeline-dot"></span>
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <h4 class="text-lg font-bold">네오플러스</h4>
+            <span class="text-sm text-slate-500 dark:text-slate-400">SI사업팀 대리 · 팀원</span>
+          </div>
+          <p class="text-sm text-brand-500 font-medium mb-3">2023.09 ~ 2026.04 · 2년 8개월</p>
+          <ul class="text-sm text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed list-disc list-outside ms-4">
+            <li>벤처인증시스템 고도화 및 UX/UI 개선 — 이의신청 프로세스 설계, Quartz 기반 오픈API 수집 배치, 심의·의결 아카이브 조회 서비스 개발 (2023.10~2024.01)</li>
+            <li>벤처인증시스템 SM — 통계 조회 기능 개선·최적화, 장기 미처리 건 자동 메일링 및 초기화 배치 개발 (2024.01~2024.10)</li>
+            <li>기업인력애로센터 SM — 채용공고 연동 모니터링, 검색엔진 기반 전용 채용관·통계 추출·추천 메일링 배치 개발 (2024.10~2026.04)</li>
+            <li>중소벤처기업진흥공단 데이터 송수신 서비스 구축(SI) — Oracle-MariaDB 이기종 DB 연동 모델링, Jenkins 기반 CI/CD 인프라 구축 (2025.05~2025.08)</li>
+          </ul>
+        </li>
+
+        <li class="mb-12 ms-8">
+          <span class="timeline-dot"></span>
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <h4 class="text-lg font-bold">비즈니스온커뮤니케이션</h4>
+            <span class="text-sm text-slate-500 dark:text-slate-400">연동사업팀 운영파트 대리 · 팀원</span>
+          </div>
+          <p class="text-sm text-brand-500 font-medium mb-3">2020.02 ~ 2023.04 · 3년 3개월</p>
+          <ul class="text-sm text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed list-disc list-outside ms-4">
+            <li>스마트빌 전자문서 서비스(구버전) 이전 설치, 유지보수 및 오류 처리 지원</li>
+            <li>스마트빌 전자문서 서비스(차세대) 고객사 설치 및 유지보수 지원</li>
+            <li>스마트빌 전자문서 서비스 StandAlone 시스템 개발 및 유지보수 (Grails)</li>
+            <li>스마트빌 전자문서 서비스(오픈API) 연동 지원 및 개발 가이드 제공</li>
+          </ul>
+        </li>
+
+        <li class="mb-12 ms-8">
+          <span class="timeline-dot"></span>
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <h4 class="text-lg font-bold">지오멕스소프트</h4>
+            <span class="text-sm text-slate-500 dark:text-slate-400">솔루션개발본부 사원</span>
+          </div>
+          <p class="text-sm text-brand-500 font-medium mb-3">2018.09 ~ 2020.02 · 1년 6개월</p>
+          <ul class="text-sm text-slate-600 dark:text-slate-300 space-y-2 leading-relaxed list-disc list-outside ms-4">
+            <li>영상반출 플랫폼 개발 및 유지보수 (eGov프레임워크, JSP, PostgreSQL, MySQL, Oracle)</li>
+          </ul>
+        </li>
+
+        <li class="ms-8">
+          <span class="timeline-dot bg-slate-400 dark:bg-slate-600"></span>
+          <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <h4 class="text-lg font-bold">강원대학교 (춘천)</h4>
+            <span class="text-sm text-slate-500 dark:text-slate-400">컴퓨터정보통신공학과 · 졸업</span>
+          </div>
+          <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">2013.03 ~ 2019.02 · 학점 3.53 / 4.5</p>
+        </li>
+
+      </ol>
+    </section>
+
+    <!-- Awards & Certifications -->
+    <section id="awards" class="max-w-5xl mx-auto px-6 py-16 fade-in">
+      <h2 class="text-sm font-semibold text-brand-500 uppercase tracking-wider mb-2">Recognition</h2>
+      <h3 class="text-2xl sm:text-3xl font-bold mb-10">자격증 &amp; 수상</h3>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <p class="text-xs text-slate-400 mb-1">2025.12 · 한국데이터산업진흥원</p>
+          <p class="font-semibold">SQL 개발자</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <p class="text-xs text-slate-400 mb-1">2018.08 · 과학기술정보부</p>
+          <p class="font-semibold">정보처리기사</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <p class="text-xs text-slate-400 mb-1">2018 · 강원창조경제혁신센터</p>
+          <p class="font-semibold">소셜임팩트 해커톤 대상</p>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">약의 궁합을 알려주는 어플리케이션 프로토타입 개발</p>
+        </div>
+        <div class="p-5 rounded-2xl border border-slate-200 dark:border-slate-800">
+          <p class="text-xs text-slate-400 mb-1">2017 · 강원대학교 공학교육혁신센터</p>
+          <p class="font-semibold">PT경진대회 인기상</p>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">소상공인 대상 멤버십 서비스 발표</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="max-w-5xl mx-auto px-6 py-16 fade-in">
+      <h2 class="text-sm font-semibold text-brand-500 uppercase tracking-wider mb-2">Projects</h2>
+      <h3 class="text-2xl sm:text-3xl font-bold mb-10">프로젝트 &amp; 포트폴리오</h3>
+
+      <div class="grid sm:grid-cols-2 gap-6">
+        <article class="project-card">
+          <p class="text-xs text-slate-400 mb-2">2023.10 ~ 2024.01</p>
+          <h4 class="font-bold text-lg mb-2">벤처인증시스템 고도화 &amp; UX/UI 개선</h4>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">이의신청 프로세스 설계, Quartz 기반 오픈API 배치, 아카이브 조회 서비스 개발로 문서관리 자동화를 통해 운영업무 처리속도를 개선했습니다.</p>
+          <p class="achievement">처리속도 50% 개선</p>
+          <div class="flex flex-wrap gap-2 mt-4">
+            <span class="tag">eGovFrame</span><span class="tag">JSP</span><span class="tag">MyBatis</span><span class="tag">PostgreSQL</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <p class="text-xs text-slate-400 mb-2">2024.01 ~ 2024.10</p>
+          <h4 class="font-bold text-lg mb-2">통계 조회 시스템 최적화</h4>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">통계 조회 서비스 기능을 개선하고, 신청서 초기화 배치(Quartz)를 적용해 장기 미처리 건의 예외처리 업무를 크게 줄였습니다.</p>
+          <p class="achievement">추출 요청 70% 감소</p>
+          <div class="flex flex-wrap gap-2 mt-4">
+            <span class="tag">Quartz</span><span class="tag">MyBatis</span><span class="tag">PostgreSQL</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <p class="text-xs text-slate-400 mb-2">2024.10 ~ 2026.04</p>
+          <h4 class="font-bold text-lg mb-2">검색엔진 기반 채용관 시스템</h4>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">전용 채용관을 검색엔진 기반으로 신규 개발하고, 통계 데이터 추출 및 공고·인재 추천 메일링 배치 서비스를 구축했습니다.</p>
+          <p class="achievement">검색엔진 기반 통계 · 추천 자동화</p>
+          <div class="flex flex-wrap gap-2 mt-4">
+            <span class="tag">JSP</span><span class="tag">MyBatis</span><span class="tag">MariaDB</span><span class="tag">Quartz</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <p class="text-xs text-slate-400 mb-2">2025.05 ~ 2025.08</p>
+          <h4 class="font-bold text-lg mb-2">이기종 DB 데이터 송수신 서비스 구축(SI)</h4>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mb-4 leading-relaxed">데이터 송수신 전용 서버와 Jenkins 기반 CI/CD 환경을 구성하고, Oracle-MariaDB 간 데이터 모델을 설계·검증했습니다.</p>
+          <p class="achievement">배포 자동화 · 데이터 정합성 검증</p>
+          <div class="flex flex-wrap gap-2 mt-4">
+            <span class="tag">Java</span><span class="tag">Oracle</span><span class="tag">MariaDB</span><span class="tag">Jenkins</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="https://github.com/jeonseonghyeok/SCV" target="_blank" rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 font-semibold text-sm hover:opacity-90 transition-opacity">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 5.01 3.29 9.26 7.86 10.76.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.79.55A11.53 11.53 0 0 0 23 11.52C23 5.24 18.27.5 12 .5Z"/></svg>
+          GitHub 포트폴리오 보기
+        </a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="max-w-5xl mx-auto px-6 py-16 fade-in">
+      <h2 class="text-sm font-semibold text-brand-500 uppercase tracking-wider mb-2">Contact</h2>
+      <h3 class="text-2xl sm:text-3xl font-bold mb-10">연락처</h3>
+
+      <div class="grid sm:grid-cols-2 gap-4">
+        <a href="mailto:jukury@naver.com" class="contact-card">
+          <span class="contact-icon">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0-.83.67-1.5 1.5-1.5h16.5c.83 0 1.5.67 1.5 1.5v10.5c0 .83-.67 1.5-1.5 1.5H3.75a1.5 1.5 0 0 1-1.5-1.5V6.75Z"/><path stroke-linecap="round" stroke-linejoin="round" d="m3 6.5 9 6.5 9-6.5"/></svg>
+          </span>
+          <span>
+            <span class="block text-xs text-slate-400">Email</span>
+            <span class="font-semibold">jukury@naver.com</span>
+          </span>
+        </a>
+
+        <a href="tel:010-2628-9745" class="contact-card">
+          <span class="contact-icon">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 5.25c0-.83.67-1.5 1.5-1.5h2.44c.7 0 1.31.48 1.46 1.16l.86 3.88a1.5 1.5 0 0 1-.42 1.4L6.6 11.72a11.25 11.25 0 0 0 5.68 5.68l1.53-1.53a1.5 1.5 0 0 1 1.4-.42l3.88.86c.68.15 1.16.76 1.16 1.46v2.44c0 .83-.67 1.5-1.5 1.5h-1.5C9.02 21.71 2.29 14.98 2.25 6.75v-1.5Z"/></svg>
+          </span>
+          <span>
+            <span class="block text-xs text-slate-400">Phone</span>
+            <span class="font-semibold">010-2628-9745</span>
+          </span>
+        </a>
+
+        <div class="contact-card cursor-default">
+          <span class="contact-icon">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.14-7.5 11.25-7.5 11.25S4.5 17.64 4.5 10.5a7.5 7.5 0 1 1 15 0Z"/></svg>
+          </span>
+          <span>
+            <span class="block text-xs text-slate-400">Location</span>
+            <span class="font-semibold">서울 구로구 궁동</span>
+          </span>
+        </div>
+
+        <a href="https://github.com/jeonseonghyeok" target="_blank" rel="noopener noreferrer" class="contact-card">
+          <span class="contact-icon">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .5C5.73.5.98 5.24.98 11.52c0 5.01 3.29 9.26 7.86 10.76.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.05 11.05 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.7 5.4-5.28 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.79.55A11.53 11.53 0 0 0 23 11.52C23 5.24 18.27.5 12 .5Z"/></svg>
+          </span>
+          <span>
+            <span class="block text-xs text-slate-400">GitHub</span>
+            <span class="font-semibold">github.com/jeonseonghyeok</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="text-center text-xs text-slate-400 dark:text-slate-600 py-10">
+    © 2026 전성혁. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor/tooling
+node_modules/
+*.log
+
+# Claude Code local settings (machine-specific permissions)
+.claude/settings.local.json
+
+# Source resume (contains salary history, military service info beyond
+# what's published on the site) - kept local only
+이력서_20260706.pdf
